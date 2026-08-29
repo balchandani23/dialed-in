@@ -55,6 +55,14 @@
 * Android Studio / VS Code with Flutter extension
 * An active emulator or connected physical device
 
+# App Images
+<img width="1080" height="1080" alt="DialedIn-01" src="https://github.com/user-attachments/assets/efa9ea06-6968-4e31-8023-777aa8261f4c" />
+<img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/defe4260-a7a7-4bf4-9f15-b6166c462e64" />
+<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/a27706b5-0f59-4df9-ab5e-3d7e82ffb4be" />
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/cc21c091-72c4-430c-8cc6-7f58b7b1bf7e" />
+<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/33d5e83e-e386-4eb8-a8cd-0e52c9824ab2" />
+<img width="940" height="788" alt="DialedIn-02" src="https://github.com/user-attachments/assets/bdaee3c7-6ded-4486-9141-ae990da1146d" />
+
 ### Installation
 
 1. **Clone the repository:**
