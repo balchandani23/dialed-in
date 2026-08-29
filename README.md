@@ -1,16 +1,63 @@
-# dailed_in
+# Dialed In ☕
 
-A new Flutter project.
+**Dialed In** is an aesthetic, all-in-one specialty coffee companion and brewing journal built with Flutter. Whether dialing in single-origin pour-overs at home or collecting stamps across specialty cafes, Dialed In offers sensory taste profiling, extraction chronographs, barista conversion tools, and exportable share cards.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+### 📖 1. Extraction Journal & Coffee Memory
+* **Multi-Recipe Tracking**: Group multiple extractions under a single coffee bean (e.g., V60 vs. AeroPress vs. Espresso).
+* **Sensory Spider Radar Chart**: Visualize acidity, sweetness, body, clarity, and aftertaste for every extraction.
+* **Comparative Radar Overlay**: Compare two brewing methods side-by-side on an interactive comparative taste pentagon.
+* **Aesthetic PNG Share Cards**: Export high-resolution recipe share sheets directly to social platforms or messaging apps.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 🫘 2. Bean Stash & Inventory
+* **Roast Freshness Tracker**: Track days off roast with visual indicators for optimal degassing windows.
+* **Auto-Dose Deduction**: Automatically deducts gram weights from your active bean bags whenever a new brew is logged.
+* **Roast Profile & Processing Metadata**: Track origin, process (Washed, Natural, Anaerobic), roast level, and price.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 🧭 3. Cafe Passport & Wishlist
+* **Perforated Passport Stamp UI**: Log cafe visits on custom-clipped postage stamp cards.
+* **Visited vs. Wishlist**: Bookmark spots you want to explore with independent city filtering.
+* **Order & Ambiance Breakdown**: Record coffee drinks, bakery items, vibe presets, or custom ambiance tags.
+* **Stamp Card PNG Exporter**: Share your passport stamp reviews with one tap.
+
+### 🔬 4. Brew Lab & Barista Tools
+* **Extraction Chrono Dial**: Clean brewing stopwatch with method presets (V60, AeroPress, Chemex, French Press, Espresso) and overtime extraction alerts.
+* **Grinder Click Converter**: Convert click/dial settings across popular grinders (Comandante C40, Timemore C2/C3, Fellow Ode 2, Baratza Encore, 1Zpresso K-Ultra, Kingrinder K6) into universal particle size ($\mu m$).
+* **Bypass & Dilution Calculator**: Calculate hot water bypass ratios for Americanos, Long Blacks, and Cold Brew concentrates.
+* **Coffee Compass**: Instant diagnostic dial-in guide for eliminating sourness or bitterness.
+
+### 💾 5. Data Sovereignty & Backup
+* **Local-First Storage**: Fast, persistent offline storage powered by `shared_preferences`.
+* **Full JSON Backup & Restore**: Export and restore your complete database (coffees, beans, cafes, custom recipes, settings) anytime.
+* **CSV Export**: Export your extraction logs to spreadsheets.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Framework**: [Flutter](https://flutter.dev/) (Material 3)
+* **Language**: [Dart](https://dart.dev/)
+* **State & Persistence**: `shared_preferences`
+* **File & Sharing**: `path_provider`, `share_plus`
+* **Custom UI & Canvas**: `CustomPainter`, `CustomClipper` for radar charts & stamp borders
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+* [Flutter SDK](https://docs.flutter.dev/get-started/install) (v3.0.0 or higher)
+* [Dart SDK](https://dart.dev/get-dart)
+* Android Studio / VS Code with Flutter extension
+* An active emulator or connected physical device
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/balchandani23/dialed-in.git](https://github.com/balchandani23/dialed-in.git)
+   cd dialed-in
