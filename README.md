@@ -1,6 +1,19 @@
 # Dialed In ☕
+---
+<p align="center">
+  <img src="assets/icon/app_logo.png" width="120" height="120" alt="Dialed In. Icon" />
+</p>
 
-**Dialed In** is an aesthetic, all-in-one specialty coffee companion and brewing journal built with Flutter. Whether dialing in single-origin pour-overs at home or collecting stamps across specialty cafes, Dialed In offers sensory taste profiling, extraction chronographs, barista conversion tools, and exportable share cards.
+<p align="center">
+  <b>**Dialed In** is an aesthetic, all-in-one specialty coffee companion and brewing journal built with Flutter. Whether dialing in single-origin pour-overs at home or collecting stamps across specialty cafes, Dialed In offers sensory taste profiling, extraction chronographs, barista conversion tools, and exportable share cards.</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Hive-Local%20Storage-orange?style=for-the-badge" alt="Hive" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
+</p>
 
 ---
 
